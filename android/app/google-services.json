@@ -1,0 +1,134 @@
+{
+  "project_info": {
+    "project_number": "385656588460",
+    "project_id": "lifeline-9670e",
+    "storage_bucket": "lifeline-9670e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:385656588460:android:96e376bb862807750df709",
+        "android_client_info": {
+          "package_name": "com.example.lifeline_new"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "385656588460-u4voc1p5ns0l1220blgl0tvhtc93na5h.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCS4pqWkjUSHQe82TlMgrGZCOCCg8NTfwg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "385656588460-u4voc1p5ns0l1220blgl0tvhtc93na5h.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "385656588460-n9mnnk9ejci82e3u4pdvllelm7ndig0q.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.lifeline"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:385656588460:android:f306d691ddc9550a0df709",
+        "android_client_info": {
+          "package_name": "com.example.new_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "385656588460-u4voc1p5ns0l1220blgl0tvhtc93na5h.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCS4pqWkjUSHQe82TlMgrGZCOCCg8NTfwg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "385656588460-u4voc1p5ns0l1220blgl0tvhtc93na5h.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "385656588460-n9mnnk9ejci82e3u4pdvllelm7ndig0q.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.lifeline"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:385656588460:android:69c0710f77fa6d130df709",
+        "android_client_info": {
+          "package_name": "com.lifeline.ambulance"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "385656588460-1cknit4vufas2nk82ed85pf7bh6f9c96.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.lifeline.ambulance",
+            "certificate_hash": "311d9cc68ab5add97d79d7a06aa5ba0387d12328"
+          }
+        },
+        {
+          "client_id": "385656588460-rnc4tpfsutavmk2d81lmm91ihann97uq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.lifeline.ambulance",
+            "certificate_hash": "d8b3f65ff70a309744dd3c6f9a645fe9c5807f64"
+          }
+        },
+        {
+          "client_id": "385656588460-u4voc1p5ns0l1220blgl0tvhtc93na5h.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCS4pqWkjUSHQe82TlMgrGZCOCCg8NTfwg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "385656588460-u4voc1p5ns0l1220blgl0tvhtc93na5h.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "385656588460-n9mnnk9ejci82e3u4pdvllelm7ndig0q.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.lifeline"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
